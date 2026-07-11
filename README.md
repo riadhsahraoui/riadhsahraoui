@@ -4,7 +4,7 @@ AZUL👋 My name is Riadh
 Master’s degree in Electronic Instrumentation.
 ----------------------------------------------
 
-* 🌍  I'm based in Toronto
+* 🌍  based in Toronto
 * 💬  student at college boreal
 
 <p align="left">
