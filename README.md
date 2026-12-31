@@ -92,21 +92,60 @@ Hands-on experience configuring directory services, DNS, DHCP, Group Policy and 
 
 ---
 
-## GITHUB ANALYTICS
+## THE BIGGER PICTURE
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=riadhsahraoui&show_icons=true&hide_border=true&bg_color=080808&title_color=00ff88&icon_color=00ff88&text_color=e5e5e5&ring_color=00ff88&include_all_commits=true"/>
+<table width="100%">
+<tr>
+<td align="center" width="50%">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riadhsahraoui&layout=compact&hide_border=true&bg_color=080808&title_color=00ff88&text_color=e5e5e5"/>
+<img src="https://skillicons.dev/icons?i=linux,windows&theme=dark" height="45"/>
 
-<br/><br/>
+### SYSTEMS & NETWORKS
 
-<img src="https://streak-stats.demolab.com?user=riadhsahraoui&theme=dark&hide_border=true&background=080808&ring=00ff88&fire=00ff88&currStreakLabel=00ff88" width="75%"/>
+Operating systems · Infrastructure · Networking
 
-<br/><br/>
+</td>
+<td align="center" width="50%">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=riadhsahraoui&bg_color=080808&color=00ff88&line=00ff88&point=ffffff&area=true&hide_border=true" width="100%"/>
+<img src="https://skillicons.dev/icons?i=angular,ts,js&theme=dark" height="45"/>
+
+### SOFTWARE DEVELOPMENT
+
+Web technologies · Mobile apps · Programming
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark" height="45"/>
+
+### ELECTRONICS
+
+Instrumentation · Hardware · Embedded systems
+
+</td>
+<td align="center" width="50%">
+
+<img src="https://skillicons.dev/icons?i=git,bash&theme=dark" height="45"/>
+
+### TOOLS & AUTOMATION
+
+Scripting · Version control · Command line
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+### TWO FIELDS. ONE CURIOSITY.
+
+**Electronics → Computer Systems → Software**
+
+I enjoy exploring how technology works, from the hardware level to the applications and systems built on top of it.
 
 </div>
 
