@@ -1,92 +1,77 @@
- <div align="center">
+<div align="center">
 
 # RIADH SAHRAOUI
 
-### Electronics Engineering × Computer Systems
+### Electronics & Computer Systems
 
 `Electronic Instrumentation` · `Software Development` · `IT Infrastructure`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=39E58C&center=true&vCenter=true&width=600&lines=From+electronics+to+computer+systems.;Building+knowledge+across+disciplines.;Engineering+mindset.+Developer+ambition." />
+**Engineer by background. Expanding into computer systems and software.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=39E58C)](https://github.com/riadhsahraoui)
-[![Location](https://img.shields.io/badge/Toronto-Canada-111111?style=flat-square&logo=googlemaps&logoColor=39E58C)](https://github.com/riadhsahraoui)
+Toronto, Canada
+
+[![GitHub](https://img.shields.io/badge/GitHub-riadhsahraoui-111111?style=for-the-badge&logo=github&logoColor=39E58C)](https://github.com/riadhsahraoui)
 
 </div>
 
 ---
 
-### `01 // PROFILE`
+## `01 // ABOUT ME`
 
-```yaml
-name: Riadh Sahraoui
-location: Toronto, Canada
+I have a Master's degree in **Electronic Instrumentation** and I am currently studying **Computer Systems Technology at Collège Boréal** in Canada.
 
-background:
-  - Master's Degree in Electronic Instrumentation
-  - Computer Systems Technology
+My background combines electronics, instrumentation and technical problem-solving with a growing focus on software development, computer systems, networking and IT infrastructure.
 
-interests:
-  - Software Development
-  - Application Engineering
-  - Systems Administration
-  - Computer Networking
+I enjoy learning how things work, solving technical problems and building practical solutions.
 
-mindset: Engineering meets Technology
-```
+## `02 // EDUCATION`
 
-### `02 // EDUCATION`
+**Master's Degree — Electronic Instrumentation**  
+Mouloud Mammeri University of Tizi Ouzou, Algeria
 
-**Master's Degree — Electronic Instrumentation**
+**Computer Systems Technology**  
+Collège Boréal, Toronto, Canada  
+Currently pursuing a college diploma.
 
-University Mouloud Mammeri of Tizi Ouzou, Algeria.
-
-Academic background in electronics and instrumentation, with a foundation in measurement systems, electronic technologies and technical problem-solving.
-
-**Computer Systems Technology — Collège Boréal**
-
-Currently developing practical skills in software development, computer systems, networking and IT infrastructure.
-
-### `03 // TECHNOLOGIES`
+## `03 // TECHNOLOGIES & TOOLS`
 
 **Development**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=39E58C)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=39E58C)
-![Angular](https://img.shields.io/badge/Angular-111111?style=flat-square&logo=angular&logoColor=39E58C)
-![NativeScript](https://img.shields.io/badge/NativeScript-111111?style=flat-square&logo=nativescript&logoColor=39E58C)
+![TypeScript](https://img.shields.io/badge/TypeScript-101810?style=flat-square&logo=typescript&logoColor=39E58C)
+![JavaScript](https://img.shields.io/badge/JavaScript-101810?style=flat-square&logo=javascript&logoColor=39E58C)
+![Angular](https://img.shields.io/badge/Angular-101810?style=flat-square&logo=angular&logoColor=39E58C)
+![NativeScript](https://img.shields.io/badge/NativeScript-101810?style=flat-square&logo=nativescript&logoColor=39E58C)
+![HTML5](https://img.shields.io/badge/HTML5-101810?style=flat-square&logo=html5&logoColor=39E58C)
+![CSS3](https://img.shields.io/badge/CSS3-101810?style=flat-square&logo=css3&logoColor=39E58C)
 
 **Systems & Infrastructure**
 
-![Linux](https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=39E58C)
-![Windows Server](https://img.shields.io/badge/Windows_Server-111111?style=flat-square&logo=windows&logoColor=39E58C)
-![PowerShell](https://img.shields.io/badge/PowerShell-111111?style=flat-square&logo=powershell&logoColor=39E58C)
-![Networking](https://img.shields.io/badge/Networking-111111?style=flat-square&logo=cisco&logoColor=39E58C)
-![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=39E58C)
+![Linux](https://img.shields.io/badge/Linux-101810?style=flat-square&logo=linux&logoColor=39E58C)
+![Windows Server](https://img.shields.io/badge/Windows_Server-101810?style=flat-square&logo=windows&logoColor=39E58C)
+![PowerShell](https://img.shields.io/badge/PowerShell-101810?style=flat-square&logo=powershell&logoColor=39E58C)
+![Git](https://img.shields.io/badge/Git-101810?style=flat-square&logo=git&logoColor=39E58C)
 
-### `04 // WHAT I'M WORKING ON`
+## `04 // CURRENT FOCUS`
 
-- Developing mobile applications with Angular and NativeScript.
-- Exploring Windows Server administration and Active Directory.
-- Building practical experience with Linux, networking and system services.
-- Expanding my software development skills through academic and personal projects.
+- Application development with Angular and NativeScript.
+- Windows Server administration and Active Directory.
+- Linux, networking and system services.
+- PowerShell scripting and automation.
+- Building practical projects and strengthening my software development skills.
 
-### `05 // LANGUAGES`
+## `05 // LANGUAGES`
 
-<div align="center">
-
-![English](https://img.shields.io/badge/English-Spoken-111111?style=for-the-badge&logoColor=39E58C)
-![French](https://img.shields.io/badge/Fran%C3%A7ais-Parl%C3%A9-111111?style=for-the-badge&logoColor=39E58C)
-
-</div>
+- **French** — spoken
+- **English** — spoken
 
 ---
 
 <div align="center">
 
 ```bash
-$ echo "Engineering mindset. Continuous learning."
+riadh@github:~$ echo "Engineering mindset. Continuous learning."
 ```
 
-**RIADH SAHRAOUI** · 2026
+**Thanks for visiting!**
 
 </div>
