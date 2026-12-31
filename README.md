@@ -38,7 +38,9 @@ mindset: Engineering meets Technology
 
 **Master's Degree — Electronic Instrumentation**
 
-Academic background in electronics and instrumentation, providing an engineering foundation in measurement systems, electronic technologies and technical problem-solving.
+University Mouloud Mammeri of Tizi Ouzou, Algeria.
+
+Academic background in electronics and instrumentation, with a foundation in measurement systems, electronic technologies and technical problem-solving.
 
 **Computer Systems Technology — Collège Boréal**
 
@@ -68,13 +70,12 @@ Currently developing practical skills in software development, computer systems,
 - Building practical experience with Linux, networking and system services.
 - Expanding my software development skills through academic and personal projects.
 
-### `05 // GITHUB ACTIVITY`
+### `05 // LANGUAGES`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=riadhsahraoui&show_icons=true&hide_border=true&bg_color=080D0A&title_color=39E58C&icon_color=39E58C&text_color=CDD9D0" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riadhsahraoui&layout=compact&hide_border=true&bg_color=080D0A&title_color=39E58C&text_color=CDD9D0" />
+![English](https://img.shields.io/badge/English-Spoken-111111?style=for-the-badge&logoColor=39E58C)
+![French](https://img.shields.io/badge/Fran%C3%A7ais-Parl%C3%A9-111111?style=for-the-badge&logoColor=39E58C)
 
 </div>
 
