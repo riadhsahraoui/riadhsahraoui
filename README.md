@@ -14,24 +14,61 @@
 
 ---
 
-## `whoami`
 
-I'm Riadh — an IT student with an academic background in electronics and electronic instrumentation, now expanding into computer systems, software development and infrastructure.
+## `whoami` — A little about me
 
-I enjoy understanding how things work, from low-level systems and networks to applications and user interfaces.
+<div align="center">
 
-```bash
-$ whoami
-Riadh Sahraoui
+### From electronics to technology.
 
-$ education
-Master's     → Electronic Instrumentation
-Currently    → Computer Systems Technology
-Location     → Toronto, Canada
+I started with **electronic engineering**, earned a Master's in **Electronic Instrumentation**, and I'm now exploring the world of **IT, software development and computer systems**.
 
-$ interests
-Software Development | Networking | Systems Administration
-Linux | Windows Server | Electronics
+My background taught me how to understand complex systems. Now I'm applying that mindset to building, configuring and developing them.
+
+</div>
+
+<br/>
+
+<table width="100%">
+<tr>
+<td width="33%" align="center">
+
+<img src="https://img.shields.io/badge/01-ELECTRONICS-00ff88?style=flat-square&labelColor=080808"/>
+
+**The foundation**
+
+Electronic Instrumentation
+
+</td>
+<td width="33%" align="center">
+
+<img src="https://img.shields.io/badge/02-INFORMATION_TECH-00ff88?style=flat-square&labelColor=080808"/>
+
+**The journey**
+
+Computer Systems Technology
+
+</td>
+<td width="33%" align="center">
+
+<img src="https://img.shields.io/badge/03-CONTINUOUS_LEARNING-00ff88?style=flat-square&labelColor=080808"/>
+
+**The mindset**
+
+Build. Experiment. Improve.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+🌍 **Toronto, Canada** &nbsp; · &nbsp; 🇬🇧 **English** &nbsp; · &nbsp; 🇫🇷 **French**
+
+</div>
+
 ```
 
 ## `01 / Tech stack`
