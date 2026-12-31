@@ -1,16 +1,9 @@
 <div align="center">
 
-# RIADH SAHRAOUI
+<img src="assets/banner.svg" alt="Riadh Sahraoui — Electronics and Computer Systems" width="100%">
 
-### Electronics & Computer Systems
-
-`Electronic Instrumentation` · `Software Development` · `IT Infrastructure`
-
-**Engineer by background. Expanding into computer systems and software.**
-
-Toronto, Canada
-
-[![GitHub](https://img.shields.io/badge/GitHub-riadhsahraoui-111111?style=for-the-badge&logo=github&logoColor=39E58C)](https://github.com/riadhsahraoui)
+[![GitHub](https://img.shields.io/badge/GitHub-riadhsahraoui-101810?style=for-the-badge&logo=github&logoColor=39E58C)](https://github.com/riadhsahraoui)
+![Location](https://img.shields.io/badge/Location-Toronto%2C%20Canada-101810?style=for-the-badge&logo=googlemaps&logoColor=39E58C)
 
 </div>
 
@@ -18,22 +11,20 @@ Toronto, Canada
 
 ## `01 // ABOUT ME`
 
-I have a Master's degree in **Electronic Instrumentation** and I am currently studying **Computer Systems Technology at Collège Boréal** in Canada.
+I have a **Master's degree in Electronic Instrumentation** and I am currently studying **Computer Systems Technology at Collège Boréal** in Canada.
 
 My background combines electronics, instrumentation and technical problem-solving with a growing focus on software development, computer systems, networking and IT infrastructure.
 
-I enjoy learning how things work, solving technical problems and building practical solutions.
+I enjoy understanding how things work, solving technical problems and building practical solutions.
 
 ## `02 // EDUCATION`
 
-**Master's Degree — Electronic Instrumentation**  
-Mouloud Mammeri University of Tizi Ouzou, Algeria
+| Degree | Institution |
+|---|---|
+| **Master's — Electronic Instrumentation** | Mouloud Mammeri University of Tizi Ouzou, Algeria |
+| **Computer Systems Technology** | Collège Boréal, Toronto, Canada — currently pursuing |
 
-**Computer Systems Technology**  
-Collège Boréal, Toronto, Canada  
-Currently pursuing a college diploma.
-
-## `03 // TECHNOLOGIES & TOOLS`
+## `03 // TECH STACK`
 
 **Development**
 
