@@ -52,8 +52,8 @@ I enjoy understanding how things work, solving technical problems and building p
 
 ## `05 // LANGUAGES`
 
-- **French** — spoken
-- **English** — spoken
+- **French** — 
+- **English** — 
 
 ---
 
